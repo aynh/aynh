@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "The pain... the pleasure... and the shame all drive me crazy."
+> "This whole world is nothing but lies, lies! Lemme show you what I like to call the truth, the truth called despair!"
 
-&mdash; [**Misaki Takahashi**](https://myanimelist.net/character.php?q=Misaki%20Takahashi&cat=character), [**Junjou Romantica**](https://myanimelist.net/search/all?q=Junjou%20Romantica&cat=all)
+&mdash; [**Hazama**](https://myanimelist.net/character.php?q=Hazama&cat=character), [**BlazBlue: Alter Memory**](https://myanimelist.net/search/all?q=BlazBlue%3A%20Alter%20Memory&cat=all)
