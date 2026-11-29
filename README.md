@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "I pity you. You just don't get it at all... there's not a thing I don't cherish!"
+> "All those who wander in the darkness seek the light, but when they reach the light, they turn away their eyes from the blinding glare."
 
-&mdash; [**Cloud Strife**](https://myanimelist.net/character.php?q=Cloud%20Strife&cat=character), [**Final Fantasy VII**](https://myanimelist.net/search/all?q=Final%20Fantasy%20VII&cat=all)
+&mdash; [**Kazkis Hauer**](https://myanimelist.net/character.php?q=Kazkis%20Hauer&cat=character), [**Ergo Proxy**](https://myanimelist.net/search/all?q=Ergo%20Proxy&cat=all)
