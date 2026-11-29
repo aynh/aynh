@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "All those who wander in the darkness seek the light, but when they reach the light, they turn away their eyes from the blinding glare."
+> "There's no use in just creating 'Love'. Empty hearts filled with 'Love' tend to be unstable."
 
-&mdash; [**Kazkis Hauer**](https://myanimelist.net/character.php?q=Kazkis%20Hauer&cat=character), [**Ergo Proxy**](https://myanimelist.net/search/all?q=Ergo%20Proxy&cat=all)
+&mdash; [**Keima Katsuragi**](https://myanimelist.net/character.php?q=Keima%20Katsuragi&cat=character), [**The World God Only Knows**](https://myanimelist.net/search/all?q=The%20World%20God%20Only%20Knows&cat=all)
