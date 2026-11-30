@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "There's no use in just creating 'Love'. Empty hearts filled with 'Love' tend to be unstable."
+> "The smile of you, who flew through this window and died, I won't ever forget, not even tomorrow."
 
-&mdash; [**Keima Katsuragi**](https://myanimelist.net/character.php?q=Keima%20Katsuragi&cat=character), [**The World God Only Knows**](https://myanimelist.net/search/all?q=The%20World%20God%20Only%20Knows&cat=all)
+&mdash; [**Kisaragi Shintaro**](https://myanimelist.net/character.php?q=Kisaragi%20Shintaro&cat=character), [**Kagerou Days**](https://myanimelist.net/search/all?q=Kagerou%20Days&cat=all)
