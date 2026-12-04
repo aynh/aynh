@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "Love provides the worth of everything in the world. Without love...gold, silver, horses, and women...all are worthless."
+> "In our culture, the phenomena known as emotion is considered a mental disorder."
 
-&mdash; [**Father Willibald**](https://myanimelist.net/character.php?q=Father%20Willibald&cat=character), [**Vinland Saga**](https://myanimelist.net/search/all?q=Vinland%20Saga&cat=all)
+&mdash; [**Kyubee**](https://myanimelist.net/character.php?q=Kyubee&cat=character), [**Mahou Shoujo Madoka Magica**](https://myanimelist.net/search/all?q=Mahou%20Shoujo%20Madoka%20Magica&cat=all)
