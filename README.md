@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "Love is a delusion. If both have the same delusion, that love becomes real. However... if the feelings of each one is different, that is nothing more than a joke..."
+> "Well, I give up. Can't win against fools."
 
-&mdash; [**Claire Bernardus**](https://myanimelist.net/character.php?q=Claire%20Bernardus&cat=character), [**Umineko no Naku Koro ni Chiru Episode 7: Requiem of the...**](https://myanimelist.net/search/all?q=Umineko%20no%20Naku%20Koro%20ni%20Chiru%20Episode%207%3A%20Requiem%20of%20the...&cat=all)
+&mdash; [**Jigo**](https://myanimelist.net/character.php?q=Jigo&cat=character), [**Princess Mononoke**](https://myanimelist.net/search/all?q=Princess%20Mononoke&cat=all)
