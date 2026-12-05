@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "Conspiracy's evil influence is much closer than you think, and is always ready to deceive you!"
+> "The day before yesterday, I saw a rabbit. Yesterday, it was a deer. And today, it’s you."
 
-&mdash; [**Okabe Rintarou**](https://myanimelist.net/character.php?q=Okabe%20Rintarou&cat=character), [**Steins;Gate**](https://myanimelist.net/search/all?q=Steins%3BGate&cat=all)
+&mdash; [**Ichinose Kotomi**](https://myanimelist.net/character.php?q=Ichinose%20Kotomi&cat=character), [**CLANNAD**](https://myanimelist.net/search/all?q=CLANNAD&cat=all)
