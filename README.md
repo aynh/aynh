@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "The day before yesterday, I saw a rabbit. Yesterday, it was a deer. And today, it’s you."
+> "The more you want something, the harder it is to wait for it."
 
-&mdash; [**Ichinose Kotomi**](https://myanimelist.net/character.php?q=Ichinose%20Kotomi&cat=character), [**CLANNAD**](https://myanimelist.net/search/all?q=CLANNAD&cat=all)
+&mdash; [**Kabuto Yakushi**](https://myanimelist.net/character.php?q=Kabuto%20Yakushi&cat=character), [**Naruto**](https://myanimelist.net/search/all?q=Naruto&cat=all)
