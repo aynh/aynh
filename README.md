@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "There's no way someone who can't even protect himself can protect anyone else, is there?"
+> "No one can say they grew up in a sterile room, never failing or making mistakes. Life is an ongoing process of trial and error."
 
-&mdash; [**Touka Kirishima**](https://myanimelist.net/character.php?q=Touka%20Kirishima&cat=character), [**Tokyo Ghoul**](https://myanimelist.net/search/all?q=Tokyo%20Ghoul&cat=all)
+&mdash; [**Sonozaki Mion**](https://myanimelist.net/character.php?q=Sonozaki%20Mion&cat=character), [**Higurashi No Naku Koro Ni**](https://myanimelist.net/search/all?q=Higurashi%20No%20Naku%20Koro%20Ni&cat=all)
