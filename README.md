@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "To hell with living a life of revenge, I'm me! I live for myself! You're not my sworn enemy or anything else. You're nothing but a putrid demon!"
+> "There's no way someone who can't even protect himself can protect anyone else, is there?"
 
-&mdash; [**Favaro Leone**](https://myanimelist.net/character.php?q=Favaro%20Leone&cat=character), [**Shingeki no Bahamut: Genesis**](https://myanimelist.net/search/all?q=Shingeki%20no%20Bahamut%3A%20Genesis&cat=all)
+&mdash; [**Touka Kirishima**](https://myanimelist.net/character.php?q=Touka%20Kirishima&cat=character), [**Tokyo Ghoul**](https://myanimelist.net/search/all?q=Tokyo%20Ghoul&cat=all)
