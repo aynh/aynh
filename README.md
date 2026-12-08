@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "Look straight at the people you kill; don't take your eyes off them for a second. And don't ever forget them because they won't forget you."
+> "To hell with living a life of revenge, I'm me! I live for myself! You're not my sworn enemy or anything else. You're nothing but a putrid demon!"
 
-&mdash; [**Solf J. Kimblee**](https://myanimelist.net/character.php?q=Solf%20J.%20Kimblee&cat=character), [**Fullmetal Alchemist**](https://myanimelist.net/search/all?q=Fullmetal%20Alchemist&cat=all)
+&mdash; [**Favaro Leone**](https://myanimelist.net/character.php?q=Favaro%20Leone&cat=character), [**Shingeki no Bahamut: Genesis**](https://myanimelist.net/search/all?q=Shingeki%20no%20Bahamut%3A%20Genesis&cat=all)
