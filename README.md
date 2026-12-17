@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "To us, you are more valuable than any jewel. Would you be at ease if you left your most treasured valuable outside the bounds of your own home? A treasure is something you keep with you at all times. It is common sense."
+> "I’m not going to apologize. This is an absurd, unfair world."
 
-&mdash; [**Claude**](https://myanimelist.net/character.php?q=Claude&cat=character), [**Nisekoi**](https://myanimelist.net/search/all?q=Nisekoi&cat=all)
+&mdash; [**Yahiro Samukawa**](https://myanimelist.net/character.php?q=Yahiro%20Samukawa&cat=character), [**Guilty Crown**](https://myanimelist.net/search/all?q=Guilty%20Crown&cat=all)
