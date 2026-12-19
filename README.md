@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "I will slay all my enemies."
+> "This has got to be a joke! I'm being sucked into a black hole inside a toilet! Either that or there's one gigantic vacuum cleaner down here."
 
-&mdash; [**Van Fanel**](https://myanimelist.net/character.php?q=Van%20Fanel&cat=character), [**The Vision of Escaflowne**](https://myanimelist.net/search/all?q=The%20Vision%20of%20Escaflowne&cat=all)
+&mdash; [**Yuri Shibuya**](https://myanimelist.net/character.php?q=Yuri%20Shibuya&cat=character), [**Kyo kara Maoh!**](https://myanimelist.net/search/all?q=Kyo%20kara%20Maoh!&cat=all)
