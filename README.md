@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "This has got to be a joke! I'm being sucked into a black hole inside a toilet! Either that or there's one gigantic vacuum cleaner down here."
+> "I just...    ...want to make the woman I love happy."
 
-&mdash; [**Yuri Shibuya**](https://myanimelist.net/character.php?q=Yuri%20Shibuya&cat=character), [**Kyo kara Maoh!**](https://myanimelist.net/search/all?q=Kyo%20kara%20Maoh!&cat=all)
+&mdash; [**Hijikata Toushirou**](https://myanimelist.net/character.php?q=Hijikata%20Toushirou&cat=character), [**Gintama**](https://myanimelist.net/search/all?q=Gintama&cat=all)
