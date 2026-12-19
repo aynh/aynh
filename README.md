@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "Haven't you already lifted your foot, preparing to step forward? Then you only have one option! Finish taking that step!"
+> "I will slay all my enemies."
 
-&mdash; [**Sumire Kanō**](https://myanimelist.net/character.php?q=Sumire%20Kan%C5%8D&cat=character), [**Toradora!**](https://myanimelist.net/search/all?q=Toradora!&cat=all)
+&mdash; [**Van Fanel**](https://myanimelist.net/character.php?q=Van%20Fanel&cat=character), [**The Vision of Escaflowne**](https://myanimelist.net/search/all?q=The%20Vision%20of%20Escaflowne&cat=all)
