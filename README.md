@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "You're fat, slow and sloppy. It's not the outside that counts, but there's a limit to that too."
+> "It's fine, I'll come to save you as much as you want. I'll make you fall for me as much as you wish. Leave this to your master."
 
-&mdash; [**Atsuko Chiba**](https://myanimelist.net/character.php?q=Atsuko%20Chiba&cat=character), [**Paprika**](https://myanimelist.net/search/all?q=Paprika&cat=all)
+&mdash; [**Takumi Usui**](https://myanimelist.net/character.php?q=Takumi%20Usui&cat=character), [**Kaichou Wa Maid-Sama!**](https://myanimelist.net/search/all?q=Kaichou%20Wa%20Maid-Sama!&cat=all)
