@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "To all the young ones in your group, you are no longer someone who passes through their lives and is forgotten. You have become someone very important to them. Your hardships are their hardships too."
+> "You're fat, slow and sloppy. It's not the outside that counts, but there's a limit to that too."
 
-&mdash; [**Fay D. Flourite**](https://myanimelist.net/character.php?q=Fay%20D.%20Flourite&cat=character), [**Tsubasa Reservoir Chronicle**](https://myanimelist.net/search/all?q=Tsubasa%20Reservoir%20Chronicle&cat=all)
+&mdash; [**Atsuko Chiba**](https://myanimelist.net/character.php?q=Atsuko%20Chiba&cat=character), [**Paprika**](https://myanimelist.net/search/all?q=Paprika&cat=all)
