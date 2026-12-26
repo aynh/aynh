@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "The world runs on power. Everything is determined by the superior power. You are weak. That is why you lose."
+> "We have no reason to fear death, for we have become ghosts while still alive."
 
-&mdash; [**Ayato Kirishima**](https://myanimelist.net/character.php?q=Ayato%20Kirishima&cat=character), [**Tokyo Ghoul**](https://myanimelist.net/search/all?q=Tokyo%20Ghoul&cat=all)
+&mdash; [**Goose Perkins**](https://myanimelist.net/character.php?q=Goose%20Perkins&cat=character), [**Baccano!**](https://myanimelist.net/search/all?q=Baccano!&cat=all)
