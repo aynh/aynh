@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "We have no reason to fear death, for we have become ghosts while still alive."
+> "I don't give a rat's ass about going to hell. I guess it's because I feel like I'm already there."
 
-&mdash; [**Goose Perkins**](https://myanimelist.net/character.php?q=Goose%20Perkins&cat=character), [**Baccano!**](https://myanimelist.net/search/all?q=Baccano!&cat=all)
+&mdash; [**Mugen**](https://myanimelist.net/character.php?q=Mugen&cat=character), [**Samurai Champloo**](https://myanimelist.net/search/all?q=Samurai%20Champloo&cat=all)
