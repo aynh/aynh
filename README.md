@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "Dammit! I'm fine, I just stepped in a hole."
+> "The world runs on power. Everything is determined by the superior power. You are weak. That is why you lose."
 
-&mdash; [**Sohma Kyo**](https://myanimelist.net/character.php?q=Sohma%20Kyo&cat=character), [**Fruits Basket**](https://myanimelist.net/search/all?q=Fruits%20Basket&cat=all)
+&mdash; [**Ayato Kirishima**](https://myanimelist.net/character.php?q=Ayato%20Kirishima&cat=character), [**Tokyo Ghoul**](https://myanimelist.net/search/all?q=Tokyo%20Ghoul&cat=all)
