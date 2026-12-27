@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "Don't care anything and do not do anything that's a waste of energy."
+> "There were two kinds of strength. One was the strength that came with having something to protect. The other was the strength of having nothing to lose."
 
-&mdash; [**Oreki Houtarou**](https://myanimelist.net/character.php?q=Oreki%20Houtarou&cat=character), [**Hyouka**](https://myanimelist.net/search/all?q=Hyouka&cat=all)
+&mdash; [**Horo**](https://myanimelist.net/character.php?q=Horo&cat=character), [**Spice and Wolf**](https://myanimelist.net/search/all?q=Spice%20and%20Wolf&cat=all)
