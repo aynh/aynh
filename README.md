@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "I realized one morning... That I hate this world. This world is made of countless boxes. People bend and stuff their bodies into their own boxes. And stay there for the rest of their lives. And eventually, inside the box, they forget: what they looked like; what they loved; who they loved. That's why I'm getting out of my box. I'm one of the chosen. That's why I'm going to destroy this world."
+> "Don't care anything and do not do anything that's a waste of energy."
 
-&mdash; [**Sanetoshi Watase**](https://myanimelist.net/character.php?q=Sanetoshi%20Watase&cat=character), [**Mawaru Penguindrum**](https://myanimelist.net/search/all?q=Mawaru%20Penguindrum&cat=all)
+&mdash; [**Oreki Houtarou**](https://myanimelist.net/character.php?q=Oreki%20Houtarou&cat=character), [**Hyouka**](https://myanimelist.net/search/all?q=Hyouka&cat=all)
