@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "There were two kinds of strength. One was the strength that came with having something to protect. The other was the strength of having nothing to lose."
+> "I don't regret using my wish for another's sake. If I regret my decision now, the feelings upon which it was based will be for naught."
 
-&mdash; [**Horo**](https://myanimelist.net/character.php?q=Horo&cat=character), [**Spice and Wolf**](https://myanimelist.net/search/all?q=Spice%20and%20Wolf&cat=all)
+&mdash; [**Sayaka Miki**](https://myanimelist.net/character.php?q=Sayaka%20Miki&cat=character), [**Mahou Shoujo Madoka Magica**](https://myanimelist.net/search/all?q=Mahou%20Shoujo%20Madoka%20Magica&cat=all)
