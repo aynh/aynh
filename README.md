@@ -13,6 +13,6 @@
 
 #### 💬
 
-> "[To Yubaba] I'm not leaving until you give me a job!"
+> "A friend would not just follow another's dream... a friend would find his own reason to live."
 
-&mdash; [**Chihiro Ogino**](https://myanimelist.net/character.php?q=Chihiro%20Ogino&cat=character), [**Spirited Away**](https://myanimelist.net/search/all?q=Spirited%20Away&cat=all)
+&mdash; [**Griffith**](https://myanimelist.net/character.php?q=Griffith&cat=character), [**Berserk**](https://myanimelist.net/search/all?q=Berserk&cat=all)
